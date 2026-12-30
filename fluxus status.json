@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloads": [
     {
       "name": "Android 64-bit",
-      "url": "https://www.mediafire.com/file/cs9whjya2gap187/Fluxus_X_V1.0.0.apk/file"
+      "url": "https://gofile.io/d/AVnqRdS6"
     },
     {
       "name": "Android 32-bit",
@@ -23,7 +23,7 @@
     },
     {
       "name": "Windows EXE",
-      "url": "https://www.mediafire.com/file/wmvtw96gv9qn7ue/FluxusX1.0.1.zip/file"
+      "url": ""
     },
     {
       "name": "Linux AppImage",
